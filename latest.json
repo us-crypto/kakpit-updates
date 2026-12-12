@@ -9,6 +9,9 @@
     "rewarded": "6b1c4515e988914166c4f2af",
     "interstitial": "6b1c456ee988914166c4f2b2"
   },
-  "billing": {},
+  "billing": {
+    "bazaar": "MIHNMA0GCSqGSIb3DQEBAQUAA4G7ADCBtwKBrwC7tMxR9P5R/+u4New7ibfyHxNW6SMQyjrqOx2IWMKBAHnouoKBjysSLmpC/ORD/YbjUoZC318Xa/Izh4rWy/iTnOodsGXYJC7IPE/Obvqg7a951plGCPPePLkJgIrxpd2CnmBK8iQA9zLc80aM6F52WKZUE7UEVXxDgkFMVvB+7iEojwtotzIe7P+kfHp+NAJLGH6fcMUmu5qB4vs2h3eelEaxWcW7XOOV0Rb7zjECAwEAAQ==",
+    "myket": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCQ/ezgp9uK+MYpWg2DDgI89wYVWYT1/LCuNP1VyHtXa9pH1qrDAL/UhS6yvp+UmPTF6pMtRp7/bEvASvNMUMpO03spxPGrXTmk0hgCB6XgVY/zxO9TwzfxOhW0S+DD+es7f3OGy2zfVxGG2/vmIXNhZhz26SphDeMCVOiCKpJX+wIDAQAB"
+  },
   "stores": {}
 }
