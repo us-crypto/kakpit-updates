@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "versionCode": 1000000,
+  "apk": "kakpit.apk",
+  "notes": "اولین نسخه",
+  "ads": {
+    "tapsell": "stkhhpetfjclicfekhqdlfmjagfmbedhjjefajjdjeeqtijttlrjtfrercahmlhpdqnibf",
+    "banner": "6b1c4535debe0923f29b8e29",
+    "rewarded": "6b1c4515e988914166c4f2af",
+    "interstitial": "6b1c456ee988914166c4f2b2"
+  },
+  "billing": {},
+  "stores": {}
+}
